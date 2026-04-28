@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Record</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<script>
+    if (!localStorage.getItem("loggedIn")) {
+        window.location.href = "login.html";
+    }
+</script>
+
+<h2>Registration Module</h2>
+
+<input type="text" id="name" placeholder="Enter Name">
+<input type="text" id="course" placeholder="Enter Course">
+
+<button onclick="handleAdd()">Add</button>
+
+<br><br>
+<a href="manage.html">Go to Management Module</a>
+
+<script src="../model/model.js"></script>
+<script src="../controller/controller.js"></script>
+<script src="../app.js"></script>
+
+</body>
+</html>

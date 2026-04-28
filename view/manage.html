@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Manage Records</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<script>
+    if (!localStorage.getItem("loggedIn")) {
+        window.location.href = "login.html";
+    }
+</script>
+<h2>Management Module</h2>
+
+<input type="text" id="name" placeholder="Enter Name">
+<input type="text" id="course" placeholder="Enter Course">
+
+<button onclick="handleUpdate()">Update</button>
+
+<h3>All Records</h3>
+<div id="output"></div>
+
+<br>
+<a href="add.html">Go to Add Module</a>
+
+<script src="../model/model.js"></script>
+<script src="../controller/controller.js"></script>
+<script src="../app.js"></script>
+
+<script>
+    updateView(); // load data on page load
+</script>
+
+</body>
+</html>
